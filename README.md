@@ -95,7 +95,7 @@ This project helped in understanding:
 
 **Mukesh Kanna**
 
-GitHub: https://github.com/mukeshmannai14
+Live Link: https://mukeshmannai14.github.io/BookSky-Book-Management-Website/
 
 ---
 
