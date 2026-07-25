@@ -1,45 +1,23 @@
-# 📚 Booksky - Book Management Website
+# 📚 BookSky
 
-Booksky is a simple and interactive book management website built using **HTML5, CSS3, and JavaScript**. The application allows users to add and delete book entries dynamically without refreshing the page, providing a clean and user-friendly interface for managing a personal book collection.
-
-The project demonstrates JavaScript DOM manipulation, event handling, and dynamic content creation.
+BookSky is a responsive book management web application built using HTML, CSS, and JavaScript. It allows users to add and delete books dynamically through an interactive popup form. The project demonstrates DOM manipulation, event handling, and responsive web design.
 
 ---
 
-## 🚀 Live Demo
+## 🚀 Features
 
-🔗 https://mukeshmannai14.github.io/Booksky/
-
----
-
-## ✨ Features
-
-- 📚 Add New Books
-- 🗑️ Delete Books
-- 📝 Book Title, Author & Description
-- 📱 Responsive User Interface
-- 🎨 Modern Card Layout
-- ➕ Floating Add Button
-- 📋 Popup Form for Adding Books
-- ⚡ Dynamic Book Management
-- 🖥️ Clean & Minimal Design
+- 📖 Add new books dynamically
+- 🗑️ Delete books instantly
+- 📝 Popup form for adding books
+- 📱 Fully responsive design
+- 🎨 Modern and clean user interface
+- ⚡ Dynamic DOM manipulation
+- ➕ Floating Action Button (FAB)
+- 📋 Book title, author, and description support
 
 ---
 
-## ⚙️ JavaScript Functionalities
-
-- Add Book Functionality
-- Delete Book Functionality
-- Popup Modal Open & Close
-- DOM Manipulation
-- Event Listeners
-- Dynamic Element Creation
-- Form Handling
-- User Interaction without Page Reload
-
----
-
-## 🛠️ Technologies Used
+## 💻 Technologies Used
 
 - HTML5
 - CSS3
@@ -49,10 +27,9 @@ The project demonstrates JavaScript DOM manipulation, event handling, and dynami
 
 ## 📂 Project Structure
 
-```text
-Booksky/
+```
+BookSky/
 │
-├── images/
 ├── index.html
 ├── style.css
 ├── script.js
@@ -62,56 +39,66 @@ Booksky/
 
 ---
 
-## 📸 Website Sections
+## ⚙️ JavaScript Functionalities
 
-- Navigation Bar
-- Book Cards
-- Floating Add Button
-- Add Book Popup Form
-- Delete Button
+- Show popup form
+- Hide popup form
+- Add books dynamically
+- Delete books dynamically
+- DOM manipulation
+- Event handling
+- Prevent default form submission
+
+---
+
+## 📱 Responsive Design
+
+The website is optimized for:
+
+- 💻 Desktop
+- 📱 Mobile
+- 📲 Tablet
+
+---
+
+## 📸 Website Preview
+
+### Home Page
+- Responsive navigation bar
+- Book cards
+- Floating add button
+
+### Add Book Popup
+- Book Title
+- Book Author
+- Book Description
+- Add & Cancel buttons
 
 ---
 
 ## 🎯 Learning Outcomes
 
-Through this project, I learned:
+This project helped in understanding:
 
-- HTML5 Semantic Structure
-- CSS Styling & Layout
+- HTML Structure
+- CSS Flexbox
+- Responsive Web Design
 - JavaScript DOM Manipulation
-- Event Handling
-- Dynamic HTML Element Creation
-- Form Validation
-- Popup Modal Implementation
-- Interactive User Interface Design
+- Event Listeners
+- Dynamic Element Creation
+- Form Handling
 
 ---
 
-
-## 📈 Project Highlights
-
-- Dynamic Book Management
-- Interactive Popup Form
-- Responsive Layout
-- JavaScript DOM Manipulation
-- Add & Delete Functionality
-- Beginner-Friendly Code Structure
-- Clean UI Design
-
----
 
 ## 👨‍💻 Author
 
 **Mukesh Kanna**
 
----
-
-## ⭐ Support
-
-If you found this project useful, please consider giving it a ⭐ on GitHub.
+GitHub: https://github.com/mukeshmannai14
 
 ---
 
 ## 📄 License
 
-This project is created for educational and portfolio purposes.
+This project is licensed under the MIT License.
