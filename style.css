@@ -118,3 +118,86 @@ display: none;
 .popup-box textarea:focus{
     outline: none;
 }
+/* ========================= */
+/* Tablet View */
+/* ========================= */
+
+@media screen and (max-width: 992px) {
+
+    .book-container{
+        width:40%;
+        margin:20px;
+    }
+
+    .popup-box{
+        width:60%;
+        left:20%;
+    }
+
+}
+
+
+/* ========================= */
+/* Mobile View */
+/* ========================= */
+
+@media screen and (max-width:600px){
+
+    .navbar{
+        padding:15px;
+    }
+
+    .navbar h1{
+        font-size:32px;
+    }
+
+    .container{
+        padding:10px;
+    }
+
+    .book-container{
+        width:100%;
+        margin:15px 0;
+    }
+
+    .book-container h2{
+        font-size:26px;
+    }
+
+    .book-container p{
+        font-size:18px;
+        line-height:1.6;
+    }
+
+    .popup-box{
+        width:90%;
+        left:5%;
+        top:10%;
+        padding:20px;
+    }
+
+    .popup-box h2{
+        font-size:32px;
+    }
+
+    .popup-box input,
+    .popup-box textarea{
+
+        font-size:18px;
+    }
+
+    .popup-box button{
+
+        padding:10px 18px;
+        font-size:16px;
+    }
+
+    .add-button{
+
+        font-size:32px;
+        padding:15px 24px;
+        bottom:20px;
+        right:20px;
+    }
+
+}
